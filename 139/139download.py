@@ -8,8 +8,8 @@ import concurrent.futures
 import threading
 
 # ================= 配置区域 =================
-EMAIL_USER = '18502529712@139.com'  # 替换为你的139邮箱地址
-EMAIL_PASS = '7ba24b3f3335ce952400'  # 替换为开启IMAP服务时获取的授权码 (不是登录密码)
+EMAIL_USER = 'demo@139.com'  # 替换为你的139邮箱地址
+EMAIL_PASS = 'demo'  # 替换为开启IMAP服务时获取的授权码 (不是登录密码)
 IMAP_SERVER = 'imap.139.com'
 BASE_SAVE_FOLDER = '/Users/okonma/Downloads/Yakey'
 MAX_WORKERS = 8  # 线程数 (建议 4-10，设置过大可能会被139服务器暂时封锁IP)
