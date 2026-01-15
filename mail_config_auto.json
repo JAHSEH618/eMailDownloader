@@ -1,0 +1,18 @@
+{
+  "email_account": "zhang_yf@hisuntech.com",
+  "email_password": "",
+  "save_dir": "/Users/okonma/Downloads/zyf",
+  "imap_server": "imap.qiye.163.com",
+  "imap_port": 993,
+  "max_workers": 3,
+  "download_options": {
+    "folders": [
+      "Sent",
+      "INBOX"
+    ],
+    "max_count": null,
+    "start_date": "01-Jan-2020",
+    "skip_existing": true,
+    "auto_confirm": true
+  }
+}

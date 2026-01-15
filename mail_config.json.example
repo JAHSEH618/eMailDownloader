@@ -1,0 +1,14 @@
+{
+  "email_account": "your_email@company.com",
+  "email_password": "your_password_or_auth_code",
+  "save_dir": "./mail_downloads",
+  "imap_server": "imap.qiye.163.com",
+  "imap_port": 993,
+  "download_options": {
+    "folders": ["Sent", "INBOX"],
+    "max_count": null,
+    "start_date": null,
+    "skip_existing": true,
+    "auto_confirm": false
+  }
+}
